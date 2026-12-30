@@ -12,7 +12,7 @@ See the [Kotlin roadmap](ROADMAP.md) for development ideas and pending migration
 
 See [PERF.md](PERF.md) for repeatable, opt-in performance benchmarks, saved baselines, and comparison reports.
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.kennycason/kumo-core/badge.svg?style=flat)](https://maven-badges.herokuapp.com/maven-central/com.kennycason/kumo-core)  [![CircleCI](https://circleci.com/gh/kennycason/kumo.svg?style=svg)](https://circleci.com/gh/kennycason/kumo)<br/>
+[![Maven Central](https://img.shields.io/maven-central/v/com.kennycason/kumo-core?style=flat)](https://central.sonatype.com/artifact/com.kennycason/kumo-core)  [![CircleCI](https://circleci.com/gh/kennycason/kumo.svg?style=svg)](https://circleci.com/gh/kennycason/kumo)<br/>
 
 ### Current Features
 
